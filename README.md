@@ -15,6 +15,14 @@ About Me
 Personal Interests
 - Anime, Game, Programming, Linux, Math, 2D
 - AI, RAG/vector, customizing Linux, creating tools
+
+Experience
+- 2021: PHP JS CSS
+- 2022: PHP CSS JQuery Ajax Bootstrap
+- 2023: Laravel Tailwind VueJS
+- 2024-2025: Laravel Tailwind Livewire AlpineJS React
+- 2025: Rust Axum
+- 2026: AI Agent
 ```
 <p align="left">
  <img src="https://komarev.com/ghpvc/?username=z99natzat&style=flat-square"/>
