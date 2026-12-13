@@ -19,8 +19,8 @@ Personal Interests
 Experience
 - 2021: PHP JS CSS
 - 2022: PHP CSS JQuery Ajax Bootstrap
-- 2023: Laravel Filament Tailwind VueJS Ajax
-- 2024-2025: Laravel Tailwind Livewire AlpineJS React
+- 2023: Laravel Filament Tailwind Vue Ajax
+- 2024-2025: Laravel Tailwind Livewire AlpineJS React Typescript
 - 2025: Rust Axum
 - 2026: AI Agent
 ```
