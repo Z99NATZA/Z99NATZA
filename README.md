@@ -17,6 +17,7 @@ Personal Interests
 - AI, RAG/vector, customizing Linux, creating tools
 
 Experience
+- Begin: Basic C C++ Python Java VB.Net
 - 2021: PHP JS CSS
 - 2022: PHP CSS JQuery Ajax Bootstrap
 - 2023: Laravel Filament Tailwind Vue Ajax
