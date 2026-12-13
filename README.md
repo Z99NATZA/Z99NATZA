@@ -14,16 +14,20 @@ About Me
 
 Personal Interests
 - Anime, Game, Programming, Linux, Math, 2D
-- AI, RAG/vector, customizing Linux, creating tools
+- AI, RAG/vector, customizing Linux
 
 Experience
-- Begin: Basic C C++ Python Java VB.Net
-- 2021: PHP JS CSS
-- 2022: PHP CSS JQuery Ajax Bootstrap
-- 2023: Laravel Filament Tailwind Vue Ajax
-- 2024-2025: Laravel Tailwind Livewire AlpineJS React Typescript
-- 2025: Rust Axum
-- 2026: AI Agent
+- Begin:     Basic: C C++ Python Java VB.Net
+- 2021:      PHP JS CSS
+- 2022:      PHP CSS JQuery Ajax Bootstrap
+- 2023:      Laravel Filament Tailwind Vue Ajax
+- 2024-2025: Laravel Tailwind Livewire AlpineJS React TS
+- 2025:      Rust Axum
+- Now:       AI Agent
+
+Tools
+- Postman Docker Coolify SSH-Server MySQL MSSQL PgSQL Git
+  Tmux Codex-CLI Claude-CLI
 ```
 <p align="left">
  <img src="https://komarev.com/ghpvc/?username=z99natzat&style=flat-square"/>
